@@ -12,3 +12,5 @@ Welcome to the cloudSolutionsBundleE wiki!
 ~~Text in strikethrough is possible with " ~~ "~~
 
 There is <sub> subscripted text</sub> and <sup>superscript text</sup>
+
+> This is a quote
